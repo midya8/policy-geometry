@@ -44,7 +44,7 @@ The restricted chart's tangent `(-5/12,5/18,5/36)` is the exact Fisher-metric pr
 
 A separate binary model has `p(action1)=sigmoid(z)`, rewards `(0,1)` and local coordinate `z=theta^3` at `theta=1>0`. Natural directions are `dz=1` and `dtheta=1/3`, so the initial mapped logit tangent agrees exactly. At step `eta=1/2`, Euler updates give logit `3/2` directly versus `343/216` in the curved chart, an exact difference `19/216`. Updated action-1 probabilities are approximately `0.817574` versus `0.830329`.
 
-For the three-action fixture, step 1 along the exact logit natural direction has actual `KL(p_old || p_new)=0.725586`, while its local quadratic prediction is `41/72=0.569444`. The linear reward prediction is `71/36=1.972222` versus actual `2.303238`. Local quantities are not exact finite-step constraints or promises. The probabilities and KL in these finite-step controls use floating point; geometry, logit differences and local predictions use exact rational arithmetic.
+For the three-action fixture, step 1 along the exact logit natural direction has actual `KL(p_old || p_new)=0.725586`, while its local quadratic prediction is `41/72=0.569444`. The linear reward prediction is `71/36=1.972222` versus actual `2.303238`. Local quantities are not finite-step guarantees or promises. The probabilities and KL in these finite-step controls use floating point; geometry, logit differences and local predictions use exact rational arithmetic.
 
 ## API and witness
 
